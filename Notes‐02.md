@@ -12,10 +12,10 @@ https://drive.google.com/drive/folders/1vUv5K0M1LIkj-M2W2SrtuyQ_TrleRQ_h
 
 The following articles provide useful context to the content of this module:
 
-* [FCC - Jammer EnforcementLinks to an external site.](https://www.fcc.gov/general/jammer-enforcement)
-* [Tripwire - What is RFID Skimming?Links to an external site.](https://www.tripwire.com/state-of-security/what-rfid-skimming)
-* [MITRE - CAPEC 609: Cellular Traffic InterceptLinks to an external site.](https://capec.mitre.org/data/definitions/609.html)
-* [Comparitech - What is a relay attack?Links to an external site.](https://www.comparitech.com/blog/information-security/what-is-relay-attack/)
+* [FCC - Jammer Enforcement](https://www.fcc.gov/general/jammer-enforcement)
+* [Tripwire - What is RFID Skimming?](https://www.tripwire.com/state-of-security/what-rfid-skimming)
+* [MITRE - CAPEC 609: Cellular Traffic Intercept](https://capec.mitre.org/data/definitions/609.html)
+* [Comparitech - What is a relay attack?](https://www.comparitech.com/blog/information-security/what-is-relay-attack/)
 
 
 
@@ -31,18 +31,18 @@ Some ideas for the discussion post:
 
 Resources for WiFi standards:
 
-* [ISEE Evolution of WiFi StandardsLinks to an external site.](https://standards.ieee.org/beyond-standards/the-evolution-of-wi-fi-technology-and-standards/)
-* [CBTnuggets - When to Use 802.11 a, b, g, b, nc: WiFi StandardsLinks to an external site.](https://standards.ieee.org/beyond-standards/the-evolution-of-wi-fi-technology-and-standards/)
+* [ISEE Evolution of WiFi Standards](https://standards.ieee.org/beyond-standards/the-evolution-of-wi-fi-technology-and-standards/)
+* [CBTnuggets - When to Use 802.11 a, b, g, b, nc: WiFi Standards](https://standards.ieee.org/beyond-standards/the-evolution-of-wi-fi-technology-and-standards/)
 
  
 
 Resources for WiFi security:
 
-* [Kaspersky - WEP, WPA, WPA2 and WPA3: Differences and explanationLinks to an external site.](https://usa.kaspersky.com/resource-center/definitions/wep-vs-wpa)
-* [Avast - Wi-Fi Security: WEP vs WPA or WPA2Links to an external site.](https://www.avast.com/c-wep-vs-wpa-or-wpa2)
+* [Kaspersky - WEP, WPA, WPA2 and WPA3: Differences and explanation](https://usa.kaspersky.com/resource-center/definitions/wep-vs-wpa)
+* [Avast - Wi-Fi Security: WEP vs WPA or WPA2](https://www.avast.com/c-wep-vs-wpa-or-wpa2)
 
  
 
 Resources for Wardriving:
 
-* [Fortinet - What is WardrivingLinks to an external site.](https://www.fortinet.com/resources/cyberglossary/wardriving)
+* [Fortinet - What is Wardriving](https://www.fortinet.com/resources/cyberglossary/wardriving)
