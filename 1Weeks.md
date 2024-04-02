@@ -10,7 +10,7 @@
 
 ## Week 2: Legal and Ethical Aspects of RF
 
-> [Notes]()
+> [Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-300-Topics-in-Security/wiki/Notes%E2%80%9002)
 >
 > [Lab-1]()
 >
