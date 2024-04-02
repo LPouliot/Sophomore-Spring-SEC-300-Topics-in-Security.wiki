@@ -45,4 +45,4 @@ Resources for WiFi security:
 
 Resources for Wardriving:
 
-[Fortinet - What is WardrivingLinks to an external site.](https://www.fortinet.com/resources/cyberglossary/wardriving)
+* [Fortinet - What is WardrivingLinks to an external site.](https://www.fortinet.com/resources/cyberglossary/wardriving)
