@@ -14,6 +14,6 @@
 >
 > [Lab-1](https://github.com/LPouliot/Sophomore-Spring-SEC-300-Topics-in-Security/wiki/Lab-02%E2%80%901)
 >
-> [Lab-2]()
+> [Lab-2](https://github.com/LPouliot/Sophomore-Spring-SEC-300-Topics-in-Security/wiki/Lab-02%E2%80%902)
 
 
