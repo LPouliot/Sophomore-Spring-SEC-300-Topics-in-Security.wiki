@@ -8,7 +8,7 @@
 
 ***
 
-## Week 2: 
+## Week 2: Legal and Ethical Aspects of RF
 
 > [Notes]()
 >
