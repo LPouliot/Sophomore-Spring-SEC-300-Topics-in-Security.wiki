@@ -20,6 +20,6 @@
 
 ## Week 3: Cellular Network Protocols & Vulnerabilities
 
-> [Notes]()
+> [Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-300-Topics-in-Security/wiki/Notes%E2%80%9003)
 >
 > [Lab-1]()
