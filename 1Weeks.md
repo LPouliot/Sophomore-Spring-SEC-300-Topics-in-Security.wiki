@@ -16,4 +16,10 @@
 >
 > [Lab-2](https://github.com/LPouliot/Sophomore-Spring-SEC-300-Topics-in-Security/wiki/Lab-02%E2%80%902)
 
+***
 
+## Week 3: 
+
+> [Notes]()
+>
+> [Lab-1]()
