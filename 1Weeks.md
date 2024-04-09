@@ -18,7 +18,7 @@
 
 ***
 
-## Week 3: 
+## Week 3: Cellular Network Protocols & Vulnerabilities
 
 > [Notes]()
 >
