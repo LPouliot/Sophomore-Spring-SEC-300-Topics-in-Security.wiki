@@ -30,7 +30,7 @@
 
 ## Week 4: Receiving Radio
 
-> [Notes]()
+> [Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-300-Topics-in-Security/wiki/Notes%E2%80%9004)
 >
 > [Lab-1]()
 >
