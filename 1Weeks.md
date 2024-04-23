@@ -40,7 +40,7 @@
 
 ## Week 5: 
 
-> [Notes]()
+> [Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-300-Topics-in-Security/wiki/Notes%E2%80%9005)
 >
 > [Lab-1]()
 >
